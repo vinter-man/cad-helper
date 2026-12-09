@@ -9,7 +9,7 @@
     "gif": "npm run render && sh ./make-gif.sh"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.536",
+    "@remotion/cli": "4.0.549",
     "@remotion/google-fonts": "4.0.536",
     "react": "19.2.0",
     "react-dom": "19.2.0",
